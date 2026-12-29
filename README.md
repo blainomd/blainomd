@@ -1,8 +1,8 @@
 # Blaine Warkentine, MD
 
-I'm a physician who builds open tools for AI in care. The idea is simple: a named, licensed human stands behind each AI output.
+I hold an MD, and I build open tools for AI in care. I'm not a licensed or practicing physician. The idea is simple: a named, licensed human stands behind each AI output.
 
-Before this I spent 20+ years in orthopedic technology and health system partnerships, and grew BrainLAB's orthopedic vertical to $250M.
+Before this I spent 20+ years in orthopedic technology and health system partnerships, and grew BrainLAB's orthopedic vertical from zero.
 
 **Start here:** [blainomd.com](https://blainomd.com)
 
